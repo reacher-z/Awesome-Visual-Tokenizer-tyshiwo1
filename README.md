@@ -97,6 +97,11 @@
   - [arXiv:2505.10562](https://arxiv.org/abs/2505.10562)
   - 2025
 
+- **Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study**
+  - Fang, X., Guo, L., Chen, H. et al.
+  - [arXiv:2506.15078](https://arxiv.org/abs/2506.15078)
+  - 2025
+
 
 
 ### 2D Transformer Image Tokenizer
